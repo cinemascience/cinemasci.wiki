@@ -5,6 +5,7 @@ This Milestone is a release of Cinema Composable Image Set specification, module
 Artifacts:
 
 - [Cinema CIS specification extension](https://github.com/cinemascience/cinema/blob/master/specs/dietrich/01/extensions/cis/1.0/cis_specification_v1-0.md)
+- [Pantheon workflow](https://github.com/cinemascienceworkflows/2021-04_Miniapp-Ascent/tree/cis-example) Creates Cinema CIS databases from ECP applications.
 
 ## Background on data type
 
