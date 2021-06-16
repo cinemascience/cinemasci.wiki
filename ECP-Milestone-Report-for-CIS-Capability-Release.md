@@ -10,6 +10,9 @@ However, the composable image is a novel format with many interesting use cases,
 
 ## Use cases
 
+## History of Design
+
+This release is the second version of the CIS designed in collaboration with the Cinema community.
 # CIS specification
 
 # CIS modules
