@@ -10,8 +10,6 @@ However, the composable image is a novel format with many interesting use cases,
 
 ## Use cases
 
-## The CIS specification.
-
 # CIS specification
 
 # CIS modules
