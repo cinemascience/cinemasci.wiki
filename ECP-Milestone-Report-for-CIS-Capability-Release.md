@@ -20,7 +20,11 @@ However, the composable image is a novel format with many interesting use cases,
 
 ## ParaView
 
+We have collaborated with Kitware to expand the data export capabilities of ParaView so that many data products can be output in Cinema databases. A development branch of ParaView now includes export of float data images in Cinema databases. Our release includes a demonstration workflow that converts the current ParaView output into the CIS data format, and this is included in a test case for the CIS release. We are working with Kitware to determine the best path forward for CIS data format compliance in a future release of ParaView. In the meantime, the conversion script will be available within the CIS release.
+
 ## TTK
+
+We are working with TTK developers to integrate portions of that capability.
 
 # Pantheon workflows
 
