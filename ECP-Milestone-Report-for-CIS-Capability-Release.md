@@ -14,6 +14,10 @@ However, the composable image is a novel format with many interesting use cases,
 
 # CIS modules
 
+## Integration with other Cinema components
+
+CIS databases can be viewed in Cinema:Explorer, to view all elements in the database.
+
 # Collaborations
 
 ## ECP Ascent
