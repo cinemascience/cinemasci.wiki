@@ -11,7 +11,7 @@ Artifacts:
 - **Pantheon Workflows**
     - Pantheon workflows that create Cinema CIS databases from ECP apps and capabilities. 
         - **[Ascent Miniapp Example](https://github.com/cinemascienceworkflows/2021-04_Miniapp-Ascent/tree/cis-example)** 
-        - **[ParaView export example](https://github.com/cinemascienceworkflows/2021-05_ParaView-Convert)
+        - **[ParaView export example](https://github.com/cinemascienceworkflows/2021-05_ParaView-Convert)**
 
 ## Background on data type
 
