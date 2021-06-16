@@ -1,6 +1,6 @@
 # Overview
 
-The intention of this Milestone is to release the Cinema Composable Image Set specification, modules, documentation and example workflows to provide a baseline of capability for this format within the Cinema ecosystem.
+This Milestone is a release of Cinema Composable Image Set specification, modules, documentation and example workflows to provide a baseline of capability for this format within the Cinema ecosystem.
 
 ## Background on data type
 
@@ -44,4 +44,9 @@ Workflow repositories can be found here.
 
 # TODO
 
-- documentation for Pantheon workflows
+- Specification
+    - release addendum for CIS columns
+- Repositories
+    - test cases
+- Pantheon
+    - documentation for Pantheon workflows
