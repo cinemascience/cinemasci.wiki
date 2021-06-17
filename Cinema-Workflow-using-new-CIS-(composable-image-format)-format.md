@@ -2,13 +2,13 @@
 
 This Milestone is a release of Cinema Composable Image Set specification, modules, documentation and example workflows to provide a baseline of capability for this format within the Cinema ecosystem.
 
-Completion Criteria
+## Completion Criteria
 
 - A description of the CIS format and its application to an example Pantheon workflow
 - Any necessary commits to Cinema and Pantheon repositories
 - Updates to Cinema documentation
 
-Execution Plan
+## Execution Plan
 
 - Design of CIS format
     - **[Cinema CIS specification extension](https://github.com/cinemascience/cinema/blob/master/specs/dietrich/01/extensions/cis/1.0/cis_specification_v1-0.md)**
