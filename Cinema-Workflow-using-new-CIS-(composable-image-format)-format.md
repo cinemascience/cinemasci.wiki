@@ -2,16 +2,24 @@
 
 This Milestone is a release of Cinema Composable Image Set specification, modules, documentation and example workflows to provide a baseline of capability for this format within the Cinema ecosystem.
 
-Artifacts:
+Completion Criteria
 
-- **[Cinema CIS specification extension](https://github.com/cinemascience/cinema/blob/master/specs/dietrich/01/extensions/cis/1.0/cis_specification_v1-0.md)**
-    - Documentation and specification for an extension to the Cinema Database Specification.
-- **[Cinema CIS modules](https://github.com/cinemascience/cinemasci)** 
-    - Additional classes, documentation and examples that support the CIS extension.
-- **Pantheon Workflows**
-    - Pantheon workflows that create Cinema CIS databases from ECP apps and capabilities. 
-        - **[Ascent Miniapp Example](https://github.com/cinemascienceworkflows/2021-04_Miniapp-Ascent/tree/cis-example)** 
-        - **[ParaView export example](https://github.com/cinemascienceworkflows/2021-05_ParaView-Convert)**
+- A description of the CIS format and its application to an example Pantheon workflow
+- Any necessary commits to Cinema and Pantheon repositories
+- Updates to Cinema documentation
+
+Execution Plan
+
+- Design of CIS format
+    - **[Cinema CIS specification extension](https://github.com/cinemascience/cinema/blob/master/specs/dietrich/01/extensions/cis/1.0/cis_specification_v1-0.md)**
+    - Design of previous specification (provided for completeness). This was superceded by the new format after discussions with the Cinema community.
+- Implementation and testing of CIS components
+- Release of components
+    - **[Cinema CIS modules](https://github.com/cinemascience/cinemasci)** 
+- Application of CIS format to an example Pantheon workflow
+    - **[Ascent Miniapp Example](https://github.com/cinemascienceworkflows/2021-04_Miniapp-Ascent/tree/cis-example)** 
+- Additional artifacts
+    - **[ParaView export example](https://github.com/cinemascienceworkflows/2021-05_ParaView-Convert)**
 
 ## Background on data type
 
