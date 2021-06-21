@@ -34,17 +34,18 @@ CIS databases can be viewed in Cinema:Explorer, to view all elements in the data
 
 # Collaborations
 
-## ECP Ascent
+- ECP Ascent
+    - Working
 
-## ParaView
+- ParaView
+    - We have collaborated with Kitware to expand the data export capabilities of ParaView so that many data products can be output in Cinema databases. A development branch of ParaView now includes export of float data images in Cinema databases. Our release includes a demonstration workflow that converts the current ParaView output into the CIS data format, and this is included in a test case for the CIS release. We are working with Kitware to determine the best path forward for CIS data format compliance in a future release of ParaView. In the meantime, the conversion script will be available within the CIS release.
 
-We have collaborated with Kitware to expand the data export capabilities of ParaView so that many data products can be output in Cinema databases. A development branch of ParaView now includes export of float data images in Cinema databases. Our release includes a demonstration workflow that converts the current ParaView output into the CIS data format, and this is included in a test case for the CIS release. We are working with Kitware to determine the best path forward for CIS data format compliance in a future release of ParaView. In the meantime, the conversion script will be available within the CIS release.
+- TTK
+    - We are working with TTK developers to integrate portions of that capability.
 
-## TTK
-
-We are working with TTK developers to integrate portions of that capability.
 
 ----
+
 
 <small>
 1. J. Ahrens, S. Jourdain, P. O'Leary, J. Patchett, D. H. Rogers and M. Petersen, *An Image-Based Approach to Extreme Scale in Situ Visualization and Analysis* SC '14: Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis, 2014, pp. 424-434.
