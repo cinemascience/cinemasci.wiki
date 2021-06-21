@@ -4,11 +4,11 @@ Since its inception<sup>[1]</sup>, Cinema has included the idea of composable im
 
 However, the composable image is a novel format with many interesting use cases, and in response to user requests, we are releasing this format and related modules.
 
-<table width="350" align="right">
+<table>
 <tr><td>
 <img src="https://github.com/cinemascience/cinema/blob/master/specs/dietrich/01/extensions/cis/1.0/img/composite.png"></img>
 </td></tr>
-<tr><td><sub>Diagram of image compositing logic for the Cinema CIS format.</sub></td></tr>
+<tr><td><sub>Diagram of image compositing logic for the Cinema CIS format. Layers contain channels which can be colored interactively. Layers can be composited in different combinations to create interactive images.</sub></td></tr>
 </table>
 
 
