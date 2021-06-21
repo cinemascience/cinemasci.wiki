@@ -30,18 +30,6 @@ However, the composable image is a novel format with many interesting use cases,
 - Additional artifacts
     - **[ParaView export example](https://github.com/cinemascienceworkflows/2021-05_ParaView-Convert)**
 
-## Background on data type
-
-
-## Use cases
-
-## History of Design
-
-This release is the second version of the CIS designed in collaboration with the Cinema community.
-# CIS specification
-
-# CIS modules
-
 ## Integration with other Cinema components
 
 CIS databases can be viewed in Cinema:Explorer, to view all elements in the database.
