@@ -1,10 +1,12 @@
+<img width="400" align="right" src="https://github.com/cinemascience/cinema/blob/master/specs/dietrich/01/extensions/cis/1.0/img/composite.png"></img>
+
 This Milestone is a release of Cinema Composable Image Set specification, modules, documentation and example workflows to provide a baseline of capability for this format within the Cinema ecosystem.
 
 Since its inception<sup>[1]</sup>, Cinema has included the idea of composable images that could be explored interactively. In particular, the original paper specified interactions in which image elements could be controlled individually (turned on and off), allowing the user greater flexibility in interacting with Cinema databases. This was implemented in the first Cinema release, but was depricated due to a variety of implementation and user feedback issues. Most users are interested in datasets of images that are not composable, so we have concentrated on integrating and implementing those.
 
 However, the composable image is a novel format with many interesting use cases, and in response to user requests, we are releasing this format and related modules.
 
-<img width="200" align="right" src="https://github.com/cinemascience/cinema/blob/master/specs/dietrich/01/extensions/cis/1.0/img/composite.png"></img>
+
 
 ## Completion Criteria
 
