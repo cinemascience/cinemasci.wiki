@@ -57,20 +57,3 @@ We have collaborated with Kitware to expand the data export capabilities of Para
 
 We are working with TTK developers to integrate portions of that capability.
 
-# Pantheon workflows
-
-As part of the deliverables for this Milestone, we have released related Pantheon workflows that show end-to-end production of CIS databases using ECP applications, in-situ infrastructure and post-processing.
-
-- Ascent
-- ParaView
-
-Workflow repositories can be found here.
-
-# TODO
-
-- Specification
-    - release addendum for CIS columns
-- Repositories
-    - test cases
-- Pantheon
-    - documentation for Pantheon workflows
