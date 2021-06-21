@@ -1,4 +1,7 @@
+<figure>
 <img width="400" align="right" src="https://github.com/cinemascience/cinema/blob/master/specs/dietrich/01/extensions/cis/1.0/img/composite.png"></img>
+<figcaption>Diagram of image compositing logic for the Cinema CIS format.</figcaption>
+</figure>
 
 This Milestone is a release of Cinema Composable Image Set specification, modules, documentation and example workflows to provide a baseline of capability for this format within the Cinema ecosystem.
 
