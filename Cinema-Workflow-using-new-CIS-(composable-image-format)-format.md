@@ -1,6 +1,6 @@
-<table width="400" align="right">
+<table width="350" align="right">
 <tr><td>
-<img width="400" align="right" src="https://github.com/cinemascience/cinema/blob/master/specs/dietrich/01/extensions/cis/1.0/img/composite.png"></img>
+<img src="https://github.com/cinemascience/cinema/blob/master/specs/dietrich/01/extensions/cis/1.0/img/composite.png"></img>
 </td></tr>
 <tr><td><sub>Diagram of image compositing logic for the Cinema CIS format.</sub></td></tr>
 </table>
