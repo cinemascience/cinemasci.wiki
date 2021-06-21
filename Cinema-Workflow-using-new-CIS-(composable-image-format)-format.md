@@ -47,7 +47,7 @@ CIS databases can be viewed in Cinema:Explorer, to view all elements in the data
 ----
 
 
-<small>
+<sub>
 1. J. Ahrens, S. Jourdain, P. O'Leary, J. Patchett, D. H. Rogers and M. Petersen, *An Image-Based Approach to Extreme Scale in Situ Visualization and Analysis* SC '14: Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis, 2014, pp. 424-434.
-</small>
+</sub>
 
