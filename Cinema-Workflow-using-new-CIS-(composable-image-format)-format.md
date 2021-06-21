@@ -37,10 +37,6 @@ However, the composable image is a novel format with many interesting use cases,
 - Additional artifacts
     - **[ParaView export example](https://github.com/cinemascienceworkflows/2021-05_ParaView-Convert)**
 
-## Integration with other Cinema components
-
-CIS databases can be viewed in Cinema:Explorer, to view all elements in the database.
-
 ## Collaborations
 
 - ECP Ascent
