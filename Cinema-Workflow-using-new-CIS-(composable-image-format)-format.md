@@ -8,7 +8,7 @@ This Milestone is a release of Cinema Composable Image Set specification, module
     - **[Cinema CIS specification extension](https://github.com/cinemascience/cinema/blob/master/specs/dietrich/01/extensions/cis/1.0/cis_specification_v1-0.md)**
     - **[Cinema CIS Use cases](https://github.com/cinemascience/cinemasci/blob/compositor/doc/cis/examples.md)**
 - Any necessary commits to Cinema and Pantheon repositories
-    - **[Cinema CIS modules](https://github.com/cinemascience/cinemasci)**
+    - **[Cinema CIS modules](https://github.com/cinemascience/cinemasci/blob/compositor/doc/cis/cis.md)**
     - **[Ascent Miniapp Example](https://github.com/cinemascienceworkflows/2021-04_Miniapp-Ascent/tree/cis-example)**
 - Updates to Cinema documentation
     - **[Cinema CIS specification extension](https://github.com/cinemascience/cinema/blob/master/specs/dietrich/01/extensions/cis/1.0/cis_specification_v1-0.md)**    
