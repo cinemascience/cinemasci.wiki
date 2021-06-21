@@ -4,6 +4,8 @@ Since its inception<sup>[1]</sup>, Cinema has included the idea of composable im
 
 However, the composable image is a novel format with many interesting use cases, and in response to user requests, we are releasing this format and related modules.
 
+<img width="200" align="right" src="https://github.com/cinemascience/cinema/blob/master/specs/dietrich/01/extensions/cis/1.0/img/composite.png"></img>
+
 ## Completion Criteria
 
 - A description of the CIS format and its application to an example Pantheon workflow
