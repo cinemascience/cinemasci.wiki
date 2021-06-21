@@ -1,6 +1,6 @@
 This Milestone is a release of Cinema Composable Image Set specification, modules, documentation and example workflows to provide a baseline of capability for this format within the Cinema ecosystem.
 
-Since its inception, Cinema has included the idea of composable images that could be explored interactively. In particular, the original paper specified interactions in which image elements could be controlled individually (turned on and off), allowing the user greater flexibility in interacting with Cinema databases. This was implemented in the first Cinema release, but was depricated due to a variety of implementation and user feedback issues. Most users are interested in datasets of images that are not composable, so we have concentrated on integrating and implementing those.
+Since its inception<sup>[1]</sup>, Cinema has included the idea of composable images that could be explored interactively. In particular, the original paper specified interactions in which image elements could be controlled individually (turned on and off), allowing the user greater flexibility in interacting with Cinema databases. This was implemented in the first Cinema release, but was depricated due to a variety of implementation and user feedback issues. Most users are interested in datasets of images that are not composable, so we have concentrated on integrating and implementing those.
 
 However, the composable image is a novel format with many interesting use cases, and in response to user requests, we are releasing this format and related modules.
 
@@ -43,4 +43,10 @@ We have collaborated with Kitware to expand the data export capabilities of Para
 ## TTK
 
 We are working with TTK developers to integrate portions of that capability.
+
+----
+
+<tiny>
+1. J. Ahrens, S. Jourdain, P. O'Leary, J. Patchett, D. H. Rogers and M. Petersen, *An Image-Based Approach to Extreme Scale in Situ Visualization and Analysis* SC '14: Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis, 2014, pp. 424-434.
+</tiny>
 
