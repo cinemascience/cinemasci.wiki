@@ -1,6 +1,8 @@
 This Milestone is a release of Cinema Composable Image Set specification, modules, documentation and example workflows to provide a baseline of capability for this format within the Cinema ecosystem.
 
-Since its inception<sup>[1]</sup>, Cinema has included the idea of composable images that could be explored interactively. In particular, the original paper specified interactions in which image elements could be controlled individually (turned on and off), allowing the user greater flexibility in interacting with Cinema databases. The composable image is a novel format with many interesting [use cases](https://github.com/cinemascience/cinemasci/blob/compositor/doc/cis/examples.md), and in response to user requests, we are releasing this format and related modules.
+Since its inception<sup>[1]</sup>, Cinema has included the idea of composable images that could be explored interactively. In particular, the original paper specified interactions in which image elements could be controlled individually (turned on and off), allowing the user greater flexibility in interacting with Cinema databases. 
+
+The composable image is a novel format with many interesting [use cases](https://github.com/cinemascience/cinemasci/blob/compositor/doc/cis/examples.md), involving both rendering and data analysis.
 
 <table>
 <tr><td>
