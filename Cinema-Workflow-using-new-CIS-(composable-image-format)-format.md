@@ -2,7 +2,7 @@ This Milestone is a release of Cinema Composable Image Set specification, module
 
 Since its inception<sup>[1]</sup>, Cinema has included the idea of composable images that could be explored interactively. In particular, the original paper specified interactions in which image elements could be controlled individually (turned on and off), allowing the user greater flexibility in interacting with Cinema databases. 
 
-The composable image is a novel format with many interesting [use cases](https://github.com/cinemascience/cinemasci/blob/master/doc/cis/cis.md), involving both rendering and data analysis. As shown in Fig 1 below, images can be interactively colored (using any colormap), composited (to turn elements on and off), and rendered with an approximate lighting model (such as a shadow map). The images can be viewed in a variety of ways, as shown in Fig 2.
+The composable image is a novel format with many interesting [use cases](https://github.com/cinemascience/cinemasci/blob/release-v1.5.1/doc/cis/cis.md), involving both rendering and data analysis. As shown in Fig 1 below, images can be interactively colored (using any colormap), composited (to turn elements on and off), and rendered with an approximate lighting model (such as a shadow map). The images can be viewed in a variety of ways, as shown in Fig 2.
 
 <img src="img/capability_figure.png"></img>
 
@@ -14,11 +14,11 @@ The composable image is a novel format with many interesting [use cases](https:/
     - **[Cinema CIS specification extension](https://github.com/cinemascience/cinema/blob/master/specs/dietrich/01/extensions/cis/1.0/cis_specification_v1-0.md)**
     - **[Pantheon: Ascent Workflow](https://github.com/cinemascienceworkflows/2021-04_Miniapp-Ascent/tree/cis-example)**
 - Any necessary commits to Cinema and Pantheon repositories
-    - **[Cinema CIS modules](https://github.com/cinemascience/cinemasci/blob/master/doc/cis/modules.md)**
+    - **[Cinema CIS modules](https://github.com/cinemascience/cinemasci/blob/release-v1.5.1/doc/cis/modules.md)**
     - **[Pantheon: Ascent Workflow](https://github.com/cinemascienceworkflows/2021-04_Miniapp-Ascent/tree/cis-example)**
 - Updates to Cinema documentation
     - **[Cinema CIS specification extension](https://github.com/cinemascience/cinema/blob/master/specs/dietrich/01/extensions/cis/1.0/cis_specification_v1-0.md)**    
-    - **[Cinema CIS Use cases](https://github.com/cinemascience/cinemasci/blob/master/doc/cis/cis.md)**
+    - **[Cinema CIS Use cases](https://github.com/cinemascience/cinemasci/blob/release-v1.5.1/doc/cis/cis.md)**
 
 ## Execution Plan
 
@@ -27,7 +27,7 @@ The composable image is a novel format with many interesting [use cases](https:/
 - Implementation and testing of CIS components
     - **[Cinemacsi release v1.5](https://github.com/cinemascience/cinemasci)** 
 - Release of components
-    - **[Cinema CIS modules](https://github.com/cinemascience/cinemasci/blob/master/doc/cis/modules.md)** 
+    - **[Cinema CIS modules](https://github.com/cinemascience/cinemasci/blob/release-v1.5.1/doc/cis/modules.md)** 
 - Application of CIS format to an example Pantheon workflow
     - **[Pantheon Ascent Workflow](https://github.com/cinemascienceworkflows/2021-04_Miniapp-Ascent/tree/cis-example)** 
 
