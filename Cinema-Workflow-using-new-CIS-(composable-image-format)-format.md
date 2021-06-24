@@ -37,5 +37,6 @@ The composable image is a novel format with many interesting [use cases](https:/
 
 <sub>
 1. J. Ahrens, S. Jourdain, P. O'Leary, J. Patchett, D. H. Rogers and M. Petersen, *An Image-Based Approach to Extreme Scale in Situ Visualization and Analysis* SC '14: Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis, 2014, pp. 424-434.
+2. Data courtesy of Sadé Garcia, Michael Sukop, Florida International University; Kevin Cunningham, United States Geological Survey.
 </sub>
 
