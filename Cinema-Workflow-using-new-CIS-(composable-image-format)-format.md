@@ -6,7 +6,7 @@ The composable image is a novel format with many interesting [use cases](https:/
 
 <img src="img/capability_figure.png"></img>
 
-
+<img src="img/viewer_figure.png"></img>
 
 ## Completion Criteria
 
