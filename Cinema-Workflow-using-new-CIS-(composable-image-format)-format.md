@@ -25,7 +25,7 @@ The composable image is a novel format with many interesting [use cases](https:/
 - Design of CIS format
     - **[Cinema CIS specification extension](https://github.com/cinemascience/cinema/blob/master/specs/dietrich/01/extensions/cis/1.0/cis_specification_v1-0.md)**
 - Implementation and testing of CIS components
-    - **[Cinemacsi release v1.5](https://github.com/cinemascience/cinemasci)** 
+    - **[Cinemacsi release v1.5.1](https://github.com/cinemascience/cinemasci/tree/release-v1.5.1)** 
 - Release of components
     - **[Cinema CIS modules](https://github.com/cinemascience/cinemasci/blob/release-v1.5.1/doc/cis/modules.md)** 
 - Application of CIS format to an example Pantheon workflow
