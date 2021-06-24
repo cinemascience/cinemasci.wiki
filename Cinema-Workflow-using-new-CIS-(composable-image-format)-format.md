@@ -2,7 +2,7 @@ This Milestone is a release of Cinema Composable Image Set specification, module
 
 Since its inception<sup>[1]</sup>, Cinema has included the idea of composable images that could be explored interactively. In particular, the original paper specified interactions in which image elements could be controlled individually (turned on and off), allowing the user greater flexibility in interacting with Cinema databases. 
 
-The composable image is a novel format with many interesting [use cases](https://github.com/cinemascience/cinemasci/blob/master/doc/cis/cis.md), involving both rendering and data analysis. As shown in Fig 1 below, images can be interactively colored (using any colormap), composited (to sturn elements on and off), and rendered with an approximate lighting model (such as a shadow map). The images can be viewed in a variety of ways, as shown in Fig 2.
+The composable image is a novel format with many interesting [use cases](https://github.com/cinemascience/cinemasci/blob/master/doc/cis/cis.md), involving both rendering and data analysis. As shown in Fig 1 below, images can be interactively colored (using any colormap), composited (to turn elements on and off), and rendered with an approximate lighting model (such as a shadow map). The images can be viewed in a variety of ways, as shown in Fig 2.
 
 <img src="img/capability_figure.png"></img>
 
