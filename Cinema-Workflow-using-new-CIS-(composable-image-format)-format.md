@@ -4,11 +4,7 @@ Since its inception<sup>[1]</sup>, Cinema has included the idea of composable im
 
 The composable image is a novel format with many interesting [use cases](https://github.com/cinemascience/cinemasci/blob/master/doc/cis/cis.md), involving both rendering and data analysis.
 
-<table>
-<tr><td>
 <img src="img/capability_figure.png"></img>
-</td></tr>
-</table>
 
 
 
