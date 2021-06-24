@@ -2,7 +2,7 @@ This Milestone is a release of Cinema Composable Image Set specification, module
 
 Since its inception<sup>[1]</sup>, Cinema has included the idea of composable images that could be explored interactively. In particular, the original paper specified interactions in which image elements could be controlled individually (turned on and off), allowing the user greater flexibility in interacting with Cinema databases. 
 
-The composable image is a novel format with many interesting [use cases](https://github.com/cinemascience/cinemasci/blob/compositor/doc/cis/examples.md), involving both rendering and data analysis.
+The composable image is a novel format with many interesting [use cases](https://github.com/cinemascience/cinemasci/blob/master/doc/cis/cis.md), involving both rendering and data analysis.
 
 <table>
 <tr><td>
@@ -17,7 +17,7 @@ The composable image is a novel format with many interesting [use cases](https:/
 
 - A description of the CIS format and its application to an example Pantheon workflow
     - **[Cinema CIS specification extension](https://github.com/cinemascience/cinema/blob/master/specs/dietrich/01/extensions/cis/1.0/cis_specification_v1-0.md)**
-    - **[Cinema CIS Use cases](https://github.com/cinemascience/cinemasci/blob/compositor/doc/cis/examples.md)**
+    - **[Cinema CIS Use cases](https://github.com/cinemascience/cinemasci/blob/master/doc/cis/cis.md)**
 - Any necessary commits to Cinema and Pantheon repositories
     - **[Cinema CIS modules](https://github.com/cinemascience/cinemasci/blob/compositor/doc/cis/cis.md)**
     - **[Pantheon: Ascent Example](https://github.com/cinemascienceworkflows/2021-04_Miniapp-Ascent/tree/cis-example)**
