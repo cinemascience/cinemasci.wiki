@@ -8,7 +8,6 @@ The composable image is a novel format with many interesting [use cases](https:/
 <tr><td>
 <img src="img/capability_figure.png"></img>
 </td></tr>
-<tr><td><sub>Diagram of image compositing logic for the Cinema CIS format. Layers contain channels which can be colored interactively. Layers can be composited in different combinations to create interactive images.</sub></td></tr>
 </table>
 
 
