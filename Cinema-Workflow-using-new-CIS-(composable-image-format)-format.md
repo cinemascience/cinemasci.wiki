@@ -19,7 +19,7 @@ The composable image is a novel format with many interesting [use cases](https:/
     - **[Cinema CIS specification extension](https://github.com/cinemascience/cinema/blob/master/specs/dietrich/01/extensions/cis/1.0/cis_specification_v1-0.md)**
     - **[Cinema CIS Use cases](https://github.com/cinemascience/cinemasci/blob/master/doc/cis/cis.md)**
 - Any necessary commits to Cinema and Pantheon repositories
-    - **[Cinema CIS modules](https://github.com/cinemascience/cinemasci/blob/compositor/doc/cis/cis.md)**
+    - **[Cinema CIS modules](https://github.com/cinemascience/cinemasci/blob/compositor/doc/cis/modules.md)**
     - **[Pantheon: Ascent Example](https://github.com/cinemascienceworkflows/2021-04_Miniapp-Ascent/tree/cis-example)**
 - Updates to Cinema documentation
     - **[Cinema CIS specification extension](https://github.com/cinemascience/cinema/blob/master/specs/dietrich/01/extensions/cis/1.0/cis_specification_v1-0.md)**    
@@ -31,7 +31,7 @@ The composable image is a novel format with many interesting [use cases](https:/
     - Design of previous specification (provided for completeness). This was superceded by the new format after discussions with the Cinema community.
 - Implementation and testing of CIS components
 - Release of components
-    - **[Cinema CIS modules](https://github.com/cinemascience/cinemasci)** 
+    - **[Cinema CIS modules](https://github.com/cinemascience/cinemasci/blob/compositor/doc/cis/modules.md)** 
 - Application of CIS format to an example Pantheon workflow
     - **[Ascent Miniapp Example](https://github.com/cinemascienceworkflows/2021-04_Miniapp-Ascent/tree/cis-example)** 
 - Additional artifacts
