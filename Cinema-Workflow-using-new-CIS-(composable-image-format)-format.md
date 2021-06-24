@@ -28,6 +28,7 @@ The composable image is a novel format with many interesting [use cases](https:/
     - **[Cinemacsi release v1.5.1](https://github.com/cinemascience/cinemasci/tree/release-v1.5.1)** 
 - Release of components
     - **[Cinema CIS modules](https://github.com/cinemascience/cinemasci/blob/release-v1.5.1/doc/cis/modules.md)** 
+    - **[cinemasci module release on pypi](https://pypi.org/project/cinemasci/)
 - Application of CIS format to an example Pantheon workflow
     - **[Pantheon Ascent Workflow](https://github.com/cinemascienceworkflows/2021-04_Miniapp-Ascent/tree/cis-example)** 
 
