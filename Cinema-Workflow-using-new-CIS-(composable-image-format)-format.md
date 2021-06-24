@@ -30,8 +30,6 @@ The composable image is a novel format with many interesting [use cases](https:/
     - **[Cinema CIS modules](https://github.com/cinemascience/cinemasci/blob/master/doc/cis/modules.md)** 
 - Application of CIS format to an example Pantheon workflow
     - **[Pantheon Ascent Workflow](https://github.com/cinemascienceworkflows/2021-04_Miniapp-Ascent/tree/cis-example)** 
-- Additional artifacts
-    - **[ParaView export example](https://github.com/cinemascienceworkflows/2021-05_ParaView-Convert)**
 
 ----
 
